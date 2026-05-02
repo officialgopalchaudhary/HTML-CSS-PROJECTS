@@ -1,0 +1,23 @@
+th{
+    color: rgb(165, 42, 54);
+    font-display: auto;
+    font-size: bold;
+}
+
+td{
+    color: rgb(165, 42, 54);
+    font-display: auto;
+}
+
+table{
+    font-style: italic;
+    background-color: rgb(140, 127, 255);
+    width: 930px;
+    height: 900px;
+    
+}
+
+img{
+    width: 400px;
+    height: 200px;
+}

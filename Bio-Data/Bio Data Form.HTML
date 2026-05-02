@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APPLICATION FORM</title>
+</head>
+<body>
+    <form style="border:2px solid black; width:600px; padding:15px;">
+        <h2>Bio Data Form</h2>
+        First Name: <input type="text" name="firstname">
+        Last Name: <input type="text" name="lastname"><br><br>
+
+        Date of Birth: <input type="date" name="dob">
+        Age: <input type="number" name="age" min="1" max="100"><br><br>
+
+        Gender:
+        <select name="gender" id="">
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+        </select>
+
+        Email Address: <input type="email" name="email" placeholder="Enter email Address"><br><br>
+
+        Position:
+        <input type="radio" name="position" value="Junior">Junior developer
+        <input type="radio" name="position" value="Mid">Mid-level developer
+        <input type="radio" name="position" value="Senior">Senior developer
+        <br><br>
+
+        programming languages:
+        <input type="checkbox" name="language" value="java">Java
+        <input type="checkbox" name="language" value="javascript">JavaScript
+        <input type="checkbox" name="language" value="Python">Python
+        <br><br>
+
+        Password: <input type="password" name="password">
+        Confirm Password: <input type="password" name="confirmpassword">
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
